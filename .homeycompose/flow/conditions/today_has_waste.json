@@ -1,0 +1,82 @@
+{
+  "title": {
+    "en": "Today collection",
+    "it": "Oggi raccolta"
+  },
+  "titleFormatted": {
+    "en": "Today !{{there is|there is no}} collection of [[type]]",
+    "it": "Oggi !{{c'è|non c'è}} raccolta di [[type]]"
+  },
+  "hint": {
+    "en": "Checks today's waste collection in the local timezone.",
+    "it": "Controlla la raccolta di oggi nel fuso orario locale."
+  },
+  "args": [
+    {
+      "type": "dropdown",
+      "name": "type",
+      "title": {
+        "en": "Type",
+        "it": "Tipo"
+      },
+      "values": [
+        {
+          "id": "any",
+          "label": {
+            "en": "Any collection",
+            "it": "Qualsiasi raccolta"
+          }
+        },
+        {
+          "id": "umido",
+          "label": {
+            "en": "Organic",
+            "it": "Umido / Organico"
+          }
+        },
+        {
+          "id": "plastica",
+          "label": {
+            "en": "Plastic and metals",
+            "it": "Plastica e Metalli"
+          }
+        },
+        {
+          "id": "carta",
+          "label": {
+            "en": "Paper and cardboard",
+            "it": "Carta e Cartone"
+          }
+        },
+        {
+          "id": "vetro",
+          "label": {
+            "en": "Glass",
+            "it": "Vetro"
+          }
+        },
+        {
+          "id": "indifferenziato",
+          "label": {
+            "en": "General waste",
+            "it": "Indifferenziato"
+          }
+        },
+        {
+          "id": "verde",
+          "label": {
+            "en": "Garden waste",
+            "it": "Sfalci e Potature"
+          }
+        },
+        {
+          "id": "pannolini",
+          "label": {
+            "en": "Diapers / Textiles",
+            "it": "Pannolini / Tessili"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": {
+    "en": "Raccolta Differenziata",
+    "it": "Raccolta Differenziata"
+  },
+  "settings": [
+    {
+      "id": "showWeekStrip",
+      "type": "checkbox",
+      "value": true,
+      "title": {
+        "en": "Show weekly strip",
+        "it": "Mostra la settimana"
+      }
+    }
+  ],
+  "height": 300,
+  "transparent": false,
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/state"
+    }
+  }
+}
