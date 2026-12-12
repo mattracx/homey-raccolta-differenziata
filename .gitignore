@@ -1,0 +1,17 @@
+# Homey build output
+.homeybuild/
+
+# Dependencies
+node_modules/
+
+# Packaged apps
+*.tgz
+tools/app.tgz
+
+# Local previews and secrets
+tools/icon-preview.png
+.env
+env.json
+
+# OS
+.DS_Store

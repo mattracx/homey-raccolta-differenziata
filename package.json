@@ -1,0 +1,11 @@
+{
+  "name": "it.raciti.raccolta-differenziata",
+  "version": "1.0.0",
+  "description": "Raccolta Differenziata - weekly waste collection schedule for Homey",
+  "main": "app.js",
+  "private": true,
+  "scripts": {
+    "test": "node test/schedule.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "en": "A new collection day has started",
+    "it": "È iniziato un nuovo giorno di raccolta"
+  },
+  "hint": {
+    "en": "Fires at 00:01 local time every day.",
+    "it": "Si attiva ogni giorno alle 00:01 (ora locale)."
+  },
+  "tokens": [
+    { "name": "oggi", "type": "string", "title": { "en": "Today", "it": "Oggi" }, "example": { "en": "Umido, Vetro", "it": "Umido, Vetro" } },
+    { "name": "domani", "type": "string", "title": { "en": "Tomorrow", "it": "Domani" }, "example": { "en": "Indifferenziato", "it": "Indifferenziato" } }
+  ]
+}

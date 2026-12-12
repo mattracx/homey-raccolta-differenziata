@@ -1,0 +1,269 @@
+{
+  "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
+  "id": "it.raciti.raccolta-differenziata",
+  "version": "1.0.0",
+  "compatibility": ">=12.3.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Raccolta Differenziata",
+    "it": "Raccolta Differenziata"
+  },
+  "description": {
+    "en": "Weekly Italian waste collection schedule with dashboard widget, Flow cards and tokens.",
+    "it": "Calendario settimanale della raccolta differenziata con widget, schede Flow e token."
+  },
+  "category": [
+    "tools"
+  ],
+  "permissions": [],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Matteo Raciti"
+  },
+  "brandColor": "#16A34A",
+  "source": "https://github.com/mattracx",
+  "flow": {
+    "triggers": [
+      {
+        "title": {
+          "en": "A new collection day has started",
+          "it": "È iniziato un nuovo giorno di raccolta"
+        },
+        "hint": {
+          "en": "Fires at 00:01 local time every day.",
+          "it": "Si attiva ogni giorno alle 00:01 (ora locale)."
+        },
+        "tokens": [
+          {
+            "name": "oggi",
+            "type": "string",
+            "title": {
+              "en": "Today",
+              "it": "Oggi"
+            },
+            "example": {
+              "en": "Umido, Vetro",
+              "it": "Umido, Vetro"
+            }
+          },
+          {
+            "name": "domani",
+            "type": "string",
+            "title": {
+              "en": "Tomorrow",
+              "it": "Domani"
+            },
+            "example": {
+              "en": "Indifferenziato",
+              "it": "Indifferenziato"
+            }
+          }
+        ],
+        "id": "schedule_day_changed"
+      }
+    ],
+    "conditions": [
+      {
+        "title": {
+          "en": "Today collection",
+          "it": "Oggi raccolta"
+        },
+        "titleFormatted": {
+          "en": "Today !{{there is|there is no}} collection of [[type]]",
+          "it": "Oggi !{{c'è|non c'è}} raccolta di [[type]]"
+        },
+        "hint": {
+          "en": "Checks today's waste collection in the local timezone.",
+          "it": "Controlla la raccolta di oggi nel fuso orario locale."
+        },
+        "args": [
+          {
+            "type": "dropdown",
+            "name": "type",
+            "title": {
+              "en": "Type",
+              "it": "Tipo"
+            },
+            "values": [
+              {
+                "id": "any",
+                "label": {
+                  "en": "Any collection",
+                  "it": "Qualsiasi raccolta"
+                }
+              },
+              {
+                "id": "umido",
+                "label": {
+                  "en": "Organic",
+                  "it": "Umido / Organico"
+                }
+              },
+              {
+                "id": "plastica",
+                "label": {
+                  "en": "Plastic and metals",
+                  "it": "Plastica e Metalli"
+                }
+              },
+              {
+                "id": "carta",
+                "label": {
+                  "en": "Paper and cardboard",
+                  "it": "Carta e Cartone"
+                }
+              },
+              {
+                "id": "vetro",
+                "label": {
+                  "en": "Glass",
+                  "it": "Vetro"
+                }
+              },
+              {
+                "id": "indifferenziato",
+                "label": {
+                  "en": "General waste",
+                  "it": "Indifferenziato"
+                }
+              },
+              {
+                "id": "verde",
+                "label": {
+                  "en": "Garden waste",
+                  "it": "Sfalci e Potature"
+                }
+              },
+              {
+                "id": "pannolini",
+                "label": {
+                  "en": "Diapers / Textiles",
+                  "it": "Pannolini / Tessili"
+                }
+              }
+            ]
+          }
+        ],
+        "id": "today_has_waste"
+      },
+      {
+        "title": {
+          "en": "Tomorrow collection",
+          "it": "Domani raccolta"
+        },
+        "titleFormatted": {
+          "en": "Tomorrow !{{there is|there is no}} collection of [[type]]",
+          "it": "Domani !{{c'è|non c'è}} raccolta di [[type]]"
+        },
+        "hint": {
+          "en": "Checks tomorrow's waste collection in the local timezone.",
+          "it": "Controlla la raccolta di domani nel fuso orario locale."
+        },
+        "args": [
+          {
+            "type": "dropdown",
+            "name": "type",
+            "title": {
+              "en": "Type",
+              "it": "Tipo"
+            },
+            "values": [
+              {
+                "id": "any",
+                "label": {
+                  "en": "Any collection",
+                  "it": "Qualsiasi raccolta"
+                }
+              },
+              {
+                "id": "umido",
+                "label": {
+                  "en": "Organic",
+                  "it": "Umido / Organico"
+                }
+              },
+              {
+                "id": "plastica",
+                "label": {
+                  "en": "Plastic and metals",
+                  "it": "Plastica e Metalli"
+                }
+              },
+              {
+                "id": "carta",
+                "label": {
+                  "en": "Paper and cardboard",
+                  "it": "Carta e Cartone"
+                }
+              },
+              {
+                "id": "vetro",
+                "label": {
+                  "en": "Glass",
+                  "it": "Vetro"
+                }
+              },
+              {
+                "id": "indifferenziato",
+                "label": {
+                  "en": "General waste",
+                  "it": "Indifferenziato"
+                }
+              },
+              {
+                "id": "verde",
+                "label": {
+                  "en": "Garden waste",
+                  "it": "Sfalci e Potature"
+                }
+              },
+              {
+                "id": "pannolini",
+                "label": {
+                  "en": "Diapers / Textiles",
+                  "it": "Pannolini / Tessili"
+                }
+              }
+            ]
+          }
+        ],
+        "id": "tomorrow_has_waste"
+      }
+    ]
+  },
+  "widgets": {
+    "raccolta-differenziata": {
+      "name": {
+        "en": "Raccolta Differenziata",
+        "it": "Raccolta Differenziata"
+      },
+      "settings": [
+        {
+          "id": "showWeekStrip",
+          "type": "checkbox",
+          "value": true,
+          "title": {
+            "en": "Show weekly strip",
+            "it": "Mostra la settimana"
+          }
+        }
+      ],
+      "height": 300,
+      "transparent": false,
+      "api": {
+        "getState": {
+          "method": "GET",
+          "path": "/state"
+        }
+      },
+      "id": "raccolta-differenziata"
+    }
+  }
+}
